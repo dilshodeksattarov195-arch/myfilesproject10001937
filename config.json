@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "userdrocess",
+        "uuid": 4869618,
+        "checksum": "0niel"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
